@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel Alpha",
+  "description": "A modern fintech SaaS application providing AI-driven market insights and signals.",
+  "requestFramePermissions": ["microphone"]
+}
